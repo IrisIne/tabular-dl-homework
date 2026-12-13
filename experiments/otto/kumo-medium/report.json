@@ -1,0 +1,22 @@
+{
+  "function": "train_kumo.evaluate",
+  "metrics": {
+    "val": {
+      "accuracy": 0.8377166390419006,
+      "cross-entropy": 0.40854236483573914,
+      "score": -0.40854236483573914
+    },
+    "test": {
+      "accuracy": 0.8417531251907349,
+      "cross-entropy": 0.3986106812953949,
+      "score": -0.3986106812953949
+    }
+  },
+  "context": {
+    "val": 33001,
+    "test": 41252
+  },
+  "checkpoint": "weights/classifier.pt",
+  "time": 327.25681204600005,
+  "device": "Tesla T4"
+}

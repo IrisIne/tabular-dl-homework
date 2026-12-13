@@ -1,0 +1,9 @@
+dataset | model | metric | val | test
+california | tabpack-cosine | rmse | 0.423267 | 0.411241
+california | tabpack-ple | rmse | 0.435593 | 0.430212
+california | kumo-medium | rmse | 0.387594 | 0.367777
+california | tabpack-grouped-hybrid | rmse | 0.418533 | 0.410941
+otto | tabpack-cosine | cross-entropy | 0.457665 | 0.452848
+otto | tabpack-ple | cross-entropy | 0.447710 | 0.445558
+otto | kumo-medium | cross-entropy | 0.408542 | 0.398611
+otto | tabpack-grouped-hybrid | cross-entropy | 0.443107 | 0.441965

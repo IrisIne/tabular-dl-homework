@@ -1,0 +1,13 @@
+{
+  "data": {
+    "dataset_dir": "data/otto"
+  },
+  "device": "cuda",
+  "seed": 0,
+  "n_models": 128,
+  "embedding": "grouped-hybrid",
+  "epochs": 120,
+  "patience": 20,
+  "batch_size": 256,
+  "ensemble_limit": 32
+}
